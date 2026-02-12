@@ -1,0 +1,23 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.hprof
+
+# App build outputs
+/app/build
+/app/release
+
+# Keystore files (keep private!)
+*.jks
+*.keystore
+
+# Google Services (contains API keys)
+# Uncomment below if you want to keep it private
+# app/google-services.json

@@ -1,0 +1,56 @@
+{
+  "project_info": {
+    "project_number": "555770843207",
+    "firebase_url": "https://domired-ed4cb-default-rtdb.firebaseio.com",
+    "project_id": "domired-ed4cb",
+    "storage_bucket": "domired-ed4cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555770843207:android:5707f9c1387c89b7696162",
+        "android_client_info": {
+          "package_name": "www.domired.top"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "555770843207-5th4satsl9hgs8lmldtkeq6osf6bikut.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "www.domired.top",
+            "certificate_hash": "874ce5df201571aae7d8a9fb968e0f9abfb7d4f7"
+          }
+        },
+        {
+          "client_id": "555770843207-best66anosl7vn9n49gmt61bsn53181m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "www.domired.top",
+            "certificate_hash": "6b9a3cdf2f99dca083066166bcbe82bc65b8bf0e"
+          }
+        },
+        {
+          "client_id": "555770843207-kbd75qd36b22ef20d865qhvgv3s5djcm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDopB1xYiPDoAv9uy6ZFaJINAtlemQFrTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "555770843207-kbd75qd36b22ef20d865qhvgv3s5djcm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

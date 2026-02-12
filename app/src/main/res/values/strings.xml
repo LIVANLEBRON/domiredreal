@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DOMIRED</string>
+    <!-- OAuth 2.0 Web client ID para Google Sign-In (client_type: 3, requerido por requestIdToken) -->
+    <string name="default_web_client_id">555770843207-kbd75qd36b22ef20d865qhvgv3s5djcm.apps.googleusercontent.com</string>
+</resources>
